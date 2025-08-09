@@ -93,6 +93,8 @@ GameObject:
   - component: {fileID: 6624057632803480780}
   - component: {fileID: 4028878098966382153}
   - component: {fileID: 7536523019584220343}
+  - component: {fileID: 5792677794460170670}
+  - component: {fileID: 5792677794460170671}
   - component: {fileID: 1258783516427603910}
   m_Layer: 0
   m_Name: Cloud
@@ -201,68 +203,34 @@ MonoBehaviour:
   m_GameObject: {fileID: 6624057632803480783}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da09a0ec5324b4e4eb1a42c01597628c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  burstTimerThreshold: 2.5
-  burstEnd:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4028878098966382153}
-        m_MethodName: set_isKinematic
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 4028878098966382153}
-        m_MethodName: set_useGravity
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 6624057632803480780}
-        m_MethodName: set_enabled
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 7536523019584220343}
-        m_MethodName: set_HasExpanded
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1258783516427603910}
-        m_MethodName: Grow
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
+  m_Script: {fileID: 11500000, guid: 33850aa28a6f46e2b6af5e8c34a37d62, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &5792677794460170670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624057632803480783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d174cf258fe405f9972cc4f01c9ffae, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &5792677794460170671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6624057632803480783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 051e21733e4c4b238d6e303de7070598, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  duration: 2.5
 --- !u!114 &1258783516427603910
 MonoBehaviour:
   m_ObjectHideFlags: 0
